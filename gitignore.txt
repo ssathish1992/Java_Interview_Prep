@@ -1,0 +1,11 @@
+.metadata/
+.settings/
+.bin/
+.tmp/
+*.tmp
+*.class
+*.log
+target/
+bin/
+Thumbs.db
+.DS_Store

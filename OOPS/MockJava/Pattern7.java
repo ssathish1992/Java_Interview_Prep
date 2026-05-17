@@ -1,0 +1,35 @@
+package MockJava;
+import java.util.Scanner;
+
+public class Pattern7 {
+
+	public static void main(String[] args) {
+
+		Scanner s=new Scanner(System.in);
+		int n=s.nextInt();
+		int spc=n/2;
+		int str=1;
+		for(int i=0;i<n;i++)
+		{
+			for(int j=0;j<spc;j++)
+			{
+			System.out.print(" ");	
+			}
+			for(int k=0;k<str;k++)
+			{
+				if(k==0||k==str-1)
+				System.out.print("*");
+				else
+					System.out.print(" ");
+			}
+			if(i<n/2)
+			{spc--;
+			str=str+2;}
+			else
+				{spc++;
+			str=str-2;}
+			System.out.println();
+		}
+	}
+
+}
